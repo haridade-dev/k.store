@@ -1,0 +1,1 @@
+document.querySelectorAll('.card,.product').forEach(el=>{el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect();el.style.background=`radial-gradient(circle at ${e.clientX-r.left}px ${e.clientY-r.top}px, rgba(255,122,196,.22), rgba(255,255,255,.06) 35%, rgba(255,255,255,.03))`});el.addEventListener('mouseleave',()=>el.removeAttribute('style'))});
